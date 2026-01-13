@@ -1,0 +1,29 @@
+{
+    "name": "alnaggar/php-translation-files",
+    "description": "A php package for simple, robust loaders and dumpers for common translation file formats. It aims to make conversion and manipulation of translation resources easy for CLI scripts, build steps, or server-side tooling.",
+    "keywords": [
+        "gettext",
+        "translation",
+        "localization",
+        "i18n"
+    ],
+    "type": "library",
+    "require": {
+        "php": ">=7.3",
+        "ext-json": "*",
+        "ext-pcre": "*"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Alnaggar\\PhpTranslationFiles\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ahmad Muhammad Rashad"
+        }
+    ],
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
